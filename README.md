@@ -2,7 +2,7 @@
 
 currently post training + infra for pre/post-training @ nous research. ex-nanotron @ huggingface. DMs open
 
-[https://phuchnguyen.com](https://phuchnguyen.com)
+[https://phuchnguyen.com](https://phuchnguyen.com) | contact@phuchnguyen.com
 
 
 
