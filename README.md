@@ -6,7 +6,7 @@ currently post training + infra for pre/post-training @ nous research. ex-nanotr
 
 **DMs open**
 
-Best way to reach me is discord: neuralink, [twitter/@xariusrke](https://twitter.com/phucnhx)
+Best way to reach me is discord: neuralink, [twitter/@phucnhx](https://twitter.com/phucnhx)
 
 
 
